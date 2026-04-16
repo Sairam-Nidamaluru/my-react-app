@@ -1,0 +1,148 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Background */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  min-height: 100vh;
+}
+
+/* 🔥 Main Layout */
+.main-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 60px;
+  padding: 40px;
+}
+
+/* Form */
+form {
+  background: #ffffff;
+  padding: 30px 25px;
+  width: 350px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Heading */
+h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+  margin-right: 30%;
+}
+
+/* Labels */
+label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #444;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: 0.3s;
+}
+
+/* Focus */
+input:focus {
+  border-color: #6c63ff;
+  box-shadow: 0 0 5px rgba(108, 99, 255, 0.4);
+  outline: none;
+}
+
+/* Button */
+button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  background: #6c63ff;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #574fd6;
+}
+
+/* Table Section */
+.table-section {
+  flex: 1;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Table */
+table {
+  width: 80%;
+  border-collapse: collapse;
+}
+
+th {
+  background: #6c63ff;
+  color: white;
+}
+
+td, th {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+/* Row styling */
+tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+tr:hover {
+  background: #eef;
+}
+
+/* Action buttons container */
+td button {
+  width: 50px;
+  margin: 0 5px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* ✏️ Edit Button */
+td button:first-child {
+  background-color: #4caf50; /* green */
+  color: white;
+}
+
+td button:first-child:hover {
+  background-color: #43a047;
+}
+
+/* ❌ Delete Button */
+td button:last-child {
+  background-color: #f44336; /* red */
+  color: white;
+}
+
+td button:last-child:hover {
+  background-color: #d32f2f;
+}

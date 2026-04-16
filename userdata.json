@@ -1,0 +1,22 @@
+{
+  "user": [
+    {
+      "id": "b2fe",
+      "Username": "siva",
+      "Useremail": "siva@gmail.com",
+      "Userage": "30"
+    },
+    {
+      "Username": "siva",
+      "Useremail": "siva@gmail.com",
+      "Userage": "25",
+      "id": "747a"
+    },
+    {
+      "id": "1285",
+      "Username": "Akash",
+      "Useremail": "A@gmail.com",
+      "Userage": "20"
+    }
+  ]
+}
